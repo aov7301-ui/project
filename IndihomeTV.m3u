@@ -1,26 +1,16 @@
 #EXTM3U
 
 # === RCTI+ SECTION ===
-# Updated: 2026-11-29 06:37:36
-
-#EXTINF:-1 tvg-id="RCTI" group-title="Nasional" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/RCTI.png",RCTI
-#EXTVLCOPT:http-referrer=https://m.rctiplus.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://linier-rcti.rctiplus.id/rcti-sdi.m3u8?auth_key=1795945055-8c680e6a017d323c64f1a0295212df2c-0-dd0b73b475cadcb66004184d14157eaa
+# Updated: 2026-11-29 20:12:10
 
 #EXTINF:-1 tvg-id="MNCTV" group-title="Nasional" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/MNCTV.png",MNCTV
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://linier-mnctv.rctiplus.id/mnctv-sdi.m3u8?auth_key=1795945055-77793457ee3f37845f8b197f972d02d5-0-11878445b4d60980e66697b6bde011ff
-
-#EXTINF:-1 tvg-id="GTV" group-title="Nasional" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/GTV.png",GTV
-#EXTVLCOPT:http-referrer=https://m.rctiplus.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://linier-gtv.rctiplus.id/gtv-sdi.m3u8?auth_key=1795945056-246c28e9f4727cfab994ff4035fb6f2b-0-6ba1ec823e9c8b9b05a04e39c2e335a8
+https://linier-mnctv.rctiplus.id/mnctv-sdi.m3u8?auth_key=1795993929-28dd47dfcf4df0f43941f725dbd36807-0-ee0d238c668734011ef8c37a3330ec72
 
 #EXTINF:-1 tvg-id="iNews" group-title="Nasional" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/iNews.png",iNews
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://linier-inews.rctiplus.id/inews-sdi.m3u8?auth_key=1795945056-d20fd7715bb8716c28fc261b4e501cf7-0-3ab1f1affe3a38a1e6ac4c7b844ff8c1
+https://linier-inews.rctiplus.id/inews-sdi.m3u8?auth_key=1795993930-d2d3c88daac760a0fc5dddfa2179790c-0-bf11def703eee1c20133ecb97b153817
 
 # === END RCTI+ SECTION ===

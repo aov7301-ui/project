@@ -1,22 +1,22 @@
 #EXTM3U
-# Generated: 2026-12-04 07:39:34
+# Generated: 2026-12-04 20:33:03
 
 #EXTINF:-1 tvg-id="RCTI" group-title="Nasional" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/RCTI.png",RCTI
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://linier-rcti.rctiplus.id/rcti-sdi.m3u8?auth_key=1796380773-cd4150c3d29b655089f6fb62d1fea72c-0-8e9deef1b03253aff353b4f2abf98912
+https://linier-rcti.rctiplus.id/rcti-sdi.m3u8?auth_key=1796427182-2ba1c88918b916ddf91430a4c7aca0da-0-00ea4acb28e0f12d65618abd99160d2c
 
 #EXTINF:-1 tvg-id="MNCTV" group-title="Nasional" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/MNCTV.png",MNCTV
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://poclive.rctiplus.id/mnctv-sdi.m3u8?hdnts=exp=1796405973~hmac=88c227f33d809b11c5d0fdcd5aad0209a7578d0b28cafa95c0159b6eae45502e
+https://poclive.rctiplus.id/mnctv-sdi.m3u8?hdnts=exp=1796452382~hmac=bccf07785617623e8f8116cd83cb4f204e5c9ecc438ac1b0da5f9839425bd131
 
 #EXTINF:-1 tvg-id="GTV" group-title="Nasional" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/GTV.png",GTV
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://linier-gtv.rctiplus.id/gtv-sdi.m3u8?auth_key=1796380774-4df64cffe9bdd34b433960f040e90b58-0-b283aeace77372da3b3b2078ed676ecf
+https://linier-gtv.rctiplus.id/gtv-sdi.m3u8?auth_key=1796427182-a2adcbfee154f65f8b8b9ba74f8f146a-0-134ceee000d5737f81070669d30ed1bd
 
 #EXTINF:-1 tvg-id="iNews" group-title="Nasional" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/iNews.png",iNews
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://linier-inews.rctiplus.id/inews-sdi.m3u8?auth_key=1796380774-a0f7ef3e69be256d104b236c7e95391d-0-d7871c3519d336a74d158177b5a7b526
+https://linier-inews.rctiplus.id/inews-sdi.m3u8?auth_key=1796427183-0ab42b2c61204ec9b4c380ffb71a70e7-0-d8f215d2b36db45a384ee29e27aa86ac

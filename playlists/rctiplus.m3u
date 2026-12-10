@@ -1,7 +1,7 @@
 #EXTM3U
-# Generated: 2026-12-09 20:18:56
+# Generated: 2026-12-10 13:53:21
 
 #EXTINF:-1 tvg-id="MNCTV" group-title="Nasional" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/MNCTV.png",MNCTV
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://linier-mnctv.rctiplus.id/mnctv-sdi.m3u8?auth_key=1796883535-626a147aebcb6915a8e3796dc3d32f49-0-2e0dbc02cacdb509d0b444825c5745d5
+https://linier-mnctv.rctiplus.id/mnctv-sdi.m3u8?auth_key=1796946797-1469f2ce597e30e17440653ef9a6b0bf-0-0e74e5188d2a9519d3e22fd8bd56dd36

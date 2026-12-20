@@ -1,22 +1,22 @@
 #EXTM3U
-# Generated: 2026-12-19 21:01:30
+# Generated: 2026-12-20 04:23:17
 
 #EXTINF:-1 tvg-id="RCTI" group-title="Nasional" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/RCTI.png",RCTI
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://poclive.rctiplus.id/rcti-sdi.m3u8?hdnts=exp=1797750088~hmac=901325435ad1280045cabd377307dd4fecdd38fb3911ae0d24f77007001c953b
+https://poclive.rctiplus.id/rcti-sdi.m3u8?hdnts=exp=1797776595~hmac=dd4e177c952ece7802dae895d1ebad7c3740f6bc4ed12f536879e5e0c1175bac
 
 #EXTINF:-1 tvg-id="MNCTV" group-title="Nasional" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/MNCTV.png",MNCTV
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://poclive.rctiplus.id/mnctv-sdi.m3u8?hdnts=exp=1797750089~hmac=0183f2870d5c2a73adc270e818104b14c5af0129a0923b471d1ee504dbd4fa14
+https://poclive.rctiplus.id/mnctv-sdi.m3u8?hdnts=exp=1797776596~hmac=7df24058a5418401017baab27bef3220a488138da63be0ce1363418960edb563
 
 #EXTINF:-1 tvg-id="GTV" group-title="Nasional" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/GTV.png",GTV
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://poclive.rctiplus.id/gtv-sdi.m3u8?hdnts=exp=1797750089~hmac=4591e0b445bfe44b8fc6e926bbe4cc9dd9fe85da49db361db13013d198be4d39
+https://poclive.rctiplus.id/gtv-sdi.m3u8?hdnts=exp=1797776596~hmac=34b4538c713cec5e7dc4cbc7e8403a6414aadd1038002e9b4b497bd06c24d690
 
 #EXTINF:-1 tvg-id="iNews" group-title="Nasional" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/iNews.png",iNews
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://poclive.rctiplus.id/inews-sdi.m3u8?hdnts=exp=1797750089~hmac=e69fda1597fb9a216d1dec011433586f8b56ed824291ac2768479a3b9429cab2
+https://poclive.rctiplus.id/inews-sdi.m3u8?hdnts=exp=1797776597~hmac=c0627b4045a31dc1b61700224b17b7dd44641683556dbb6debac1e5a8164f259

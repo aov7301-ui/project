@@ -1,26 +1,26 @@
 #EXTM3U
 
 # === RCTI+ SECTION ===
-# Updated: 2026-12-21 04:51:07
+# Updated: 2026-12-21 14:41:19
 
 #EXTINF:-1 tvg-id="RCTI" group-title="Nasional" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/RCTI.png",RCTI
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://poclive.rctiplus.id/rcti-sdi.m3u8?hdnts=exp=1797864665~hmac=42f819180debcbb53fc6170834a6d8d2a0dc105c9cf40eb2809e975be42c92d7
+https://poclive.rctiplus.id/rcti-sdi.m3u8?hdnts=exp=1797900078~hmac=5d622e48ee83157be5c6c9a8139fe453a1496d6ab80fcb3c376c46dd5253b92e
 
 #EXTINF:-1 tvg-id="MNCTV" group-title="Nasional" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/MNCTV.png",MNCTV
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://poclive.rctiplus.id/mnctv-sdi.m3u8?hdnts=exp=1797864666~hmac=61e10a7f4a76ed08e1b4f63a88610fa931c6ab0bf8cebbfa4574f996de802e1e
+https://poclive.rctiplus.id/mnctv-sdi.m3u8?hdnts=exp=1797900078~hmac=8c02509cb486d7f4a4c4f4604c38f8a06a20ac7881bb1afea2fa4840ed5a1291
 
 #EXTINF:-1 tvg-id="GTV" group-title="Nasional" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/GTV.png",GTV
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://poclive.rctiplus.id/gtv-sdi.m3u8?hdnts=exp=1797864666~hmac=4008974a6681c9629b3200154e56b742dfe20a24f913f632dca8aef87c302c3b
+https://poclive.rctiplus.id/gtv-sdi.m3u8?hdnts=exp=1797900078~hmac=3b540e0c2a2f202fa16687085d27ea5bcda8419e46b9e78be9c9031c19fc3527
 
 #EXTINF:-1 tvg-id="iNews" group-title="Nasional" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/iNews.png",iNews
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://poclive.rctiplus.id/inews-sdi.m3u8?hdnts=exp=1797864666~hmac=e59350470a92e70c981f297c4c73f90aa821f773399c4e6124240f74870688a7
+https://poclive.rctiplus.id/inews-sdi.m3u8?hdnts=exp=1797900079~hmac=dcfcc0dddc3a293980c84780a8d703a15e9e121ea9bedad3260017096d41a6bc
 
 # === END RCTI+ SECTION ===

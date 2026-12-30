@@ -1,22 +1,22 @@
 #EXTM3U
-# Generated: 2026-12-30 05:41:01
+# Generated: 2026-12-30 13:54:53
 
 #EXTINF:-1 tvg-id="RCTI" group-title="Nasional" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/RCTI.png",RCTI
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://poclive.rctiplus.id/rcti-sdi.m3u8?hdnts=exp=1798645260~hmac=5219d620f6e8ff01101db0297717016df82fb706be79cdff3ad7ce03f33879d0
+https://poclive.rctiplus.id/rcti-sdi.m3u8?hdnts=exp=1798674892~hmac=e7a8fdfbd30e62147fc53a32eaef7bc1f4702976f8d4db711589990f4fd4f91c
 
 #EXTINF:-1 tvg-id="MNCTV" group-title="Nasional" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/MNCTV.png",MNCTV
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://poclive.rctiplus.id/mnctv-sdi.m3u8?hdnts=exp=1798645260~hmac=10bb878a85f6d8d720882b2826811e3efd857003079518d4840cfcac17a37ac0
+https://poclive.rctiplus.id/mnctv-sdi.m3u8?hdnts=exp=1798674892~hmac=dff60892130ef6d57d0bd2cc61b76b59bd268df1578d6749bca83c902c5091ee
 
 #EXTINF:-1 tvg-id="GTV" group-title="Nasional" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/GTV.png",GTV
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://poclive.rctiplus.id/gtv-sdi.m3u8?hdnts=exp=1798645261~hmac=68fdd928e1eeb6702995034a654798b0909442a224df5b2a2bb8e25deab40f7c
+https://poclive.rctiplus.id/gtv-sdi.m3u8?hdnts=exp=1798674892~hmac=2c8ec1880717f0e7126a8ea2e27d35aaf2032fdb927a247853ae90e8e8fa4701
 
 #EXTINF:-1 tvg-id="iNews" group-title="Nasional" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/iNews.png",iNews
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://poclive.rctiplus.id/inews-sdi.m3u8?hdnts=exp=1798645261~hmac=9e959fa5c41de75a972b7be2a1497e6a66d99d394ab44c82b2a6dab4eb38d74d
+https://poclive.rctiplus.id/inews-sdi.m3u8?hdnts=exp=1798674893~hmac=37e0be1802fd7bb7ec2aa1f61c1b3641cce736bb248025828918120059b8082c
